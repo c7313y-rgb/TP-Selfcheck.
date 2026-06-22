@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>教員セルフチェック | 今の授業づくりをやさしく整理</title>
+  <meta name="description" content="授業づくりの悩みや迷いを約5分でセルフチェック。教員の現在地をやさしく見える化し、次の一歩の糸口を整理できる静的アプリです。" />
+  <meta property="og:title" content="教員セルフチェック | 今の授業づくりをやさしく整理" />
+  <meta property="og:description" content="評価ではなく、先生の今の状況を落ち着いて整理するためのセルフチェック。悩みの見える化と、次の一歩のヒントを返します。" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <header class="site-header">
+    <nav class="topbar" aria-label="アプリ操作">
+      <a class="brand" href="#top" aria-label="トップへ">
+        <span class="brand-icon">教</span>
+        <span><b>教員セルフチェック</b><small>今の授業づくりをやさしく整理</small></span>
+      </a>
+      <div class="top-actions">
+        <button id="resetBtn" class="btn ghost" type="button">最初から</button>
+        <button id="printBtn" class="btn light" type="button">結果を保存/印刷</button>
+      </div>
+    </nav>
+
+    <section id="top" class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">Teacher self-check</p>
+        <h1>悩みを言葉にして、<br>今の状況を静かに整理する。</h1>
+        <p class="lead">授業づくり、対話、生徒の主体性、評価、ICT/AI活用、振り返りについて約5分でセルフチェック。責められることなく、今の状況と次の一歩の糸口をやさしく見つけられます。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#check">セルフチェックを始める</a>
+          <a class="btn soft" href="#app-flow">活用イメージを見る</a>
+        </div>
+        <div class="comfort-note" role="note">
+          <b>この診断は人事評価ではありません。</b>
+          <span>先生が今抱えている悩みや迷いを整理し、「何から手をつければよさそうか」を落ち着いてつかむためのセルフチェックです。</span>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="./assets/photos/hero-reflection.png" alt="放課後の教室でノートとパソコンを見ながら振り返る教員の実写写真" />
+      </figure>
+    </section>
+  </header>
+
+  <main>
+    <section class="container section warm-strip" aria-label="安心して振り返る導入">
+      <div class="strip-card">
+        <img src="./assets/photos/selfcheck-staffroom.png" alt="職員室で落ち着いてパソコンを見ながら状況を整理する教員の実写写真" />
+        <div>
+          <p class="eyebrow">A gentle place to start</p>
+          <h2>今のもやもやを、そのまま置いて大丈夫です</h2>
+          <p>授業づくりの不安は、整理する前は漠然としていて当然です。このセルフチェックは、正解を当てるためではなく、頭の中にある悩みをいったん見える形にするための入口です。</p>
+          <p class="fineprint">完璧に答える必要はありません。低いスコアほど、次に手をかけやすいテーマが見つかります。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="app-flow" class="container section">
+      <div class="section-head center">
+        <p class="eyebrow">What you can do here</p>
+        <h2>悩みを言葉にし、現在地を知り、次の一歩を見つける</h2>
+        <p>セルフチェックの結果から、今感じやすいこと、優先して見直したいテーマ、相談の下書きまでをひとつの流れで整理できます。</p>
+      </div>
+      <div class="benefit-grid">
+        <article><span>01</span><h3>悩みを吐き出す</h3><p>うまく言葉にできていない迷いも、6つの領域でやさしく整理できます。</p></article>
+        <article><span>02</span><h3>現在地をつかむ</h3><p>強みと気がかりをグラフで見える化し、いまの状態を落ち着いて確認できます。</p></article>
+        <article><span>03</span><h3>優先順位が見える</h3><p>どこから手をつけると動きやすいか、次の一歩のヒントを返します。</p></article>
+        <article><span>04</span><h3>相談の下書きができる</h3><p>結果要約をもとに、自分宛や同僚宛の相談メモをすぐに作成できます。</p></article>
+      </div>
+    </section>
+
+    <section class="container section scene-section">
+      <div class="section-head">
+        <p class="eyebrow">Scenes</p>
+        <h2>日々の具体的な場面に引き寄せて振り返れます</h2>
+        <p>放課後の振り返り、対話が生まれる授業、探究の設計、同僚との相談など、先生の実感に近い場面を思い浮かべながら回答できます。</p>
+      </div>
+      <div class="scene-grid">
+        <article class="scene-card panel">
+          <img src="./assets/photos/class-discussion.png" alt="教室で生徒同士の話し合いに寄り添う教員の実写写真" />
+          <div>
+            <h3>授業中の対話</h3>
+            <p>生徒の発言の偏りや、対話の深まり方を振り返るきっかけに。</p>
+          </div>
+        </article>
+        <article class="scene-card panel">
+          <img src="./assets/photos/lesson-planning.png" alt="教材や付箋を広げて次の授業を設計する教員の実写写真" />
+          <div>
+            <h3>次の授業の設計</h3>
+            <p>目標、活動、評価がつながっているかを見直したいときに。</p>
+          </div>
+        </article>
+        <article class="scene-card panel">
+          <img src="./assets/photos/colleague-support.png" alt="学校内で同僚と落ち着いて相談している教員の実写写真" />
+          <div>
+            <h3>同僚への相談</h3>
+            <p>一人で抱え込まず、どこを相談するとよいかを整理したいときに。</p>
+          </div>
+        </article>
+        <article class="scene-card panel">
+          <img src="./assets/photos/student-presentation.png" alt="生徒の発表を見守る教員と教室の実写写真" />
+          <div>
+            <h3>生徒の学びの手応え</h3>
+            <p>発表や振り返りの場面から、次の改善点を見つけたいときに。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="check" class="container section check-layout">
+      <aside class="panel sticky-intro">
+        <p class="eyebrow">Self check</p>
+        <h2>教員セルフチェック</h2>
+        <p>直感で回答してください。低い点があることは問題ではありません。そこは、今の授業づくりで少し手当てすると動きやすくなるポイントです。</p>
+        <div class="progress-card" aria-live="polite">
+          <div class="ring" id="progressRing"><span>0%</span></div>
+          <div><b id="progressText">未回答です</b><small id="answerCount">0 / 24 問回答</small></div>
+        </div>
+        <div class="microcopy">
+          <b>ホッとする見方</b>
+          <p>結果は「できていない判定」ではなく、「どこから整えると楽になるか」のヒントとして表示します。</p>
+        </div>
+      </aside>
+
+      <div class="check-main">
+        <section class="panel profile-panel">
+          <h3>基本情報</h3>
+          <div class="form-grid">
+            <label>お名前・ニックネーム<input id="teacherName" type="text" placeholder="例：探究担当A先生" /></label>
+            <label>所属・学校名<input id="schoolName" type="text" placeholder="例：〇〇高校" /></label>
+            <label>メールアドレス（任意）<input id="teacherEmail" type="email" placeholder="例：teacher@example.ed.jp" /></label>
+            <label>主な担当<select id="teacherRole"><option>教科担当</option><option>探究担当</option><option>進路担当</option><option>情報/DX担当</option><option>管理職・推進担当</option><option>その他</option></select></label>
+          </div>
+          <div class="concern-box">
+            <h4>今、近い悩みを選んでください（複数可）</h4>
+            <div id="concernChips" class="chips"></div>
+          </div>
+        </section>
+
+        <form id="assessmentForm" class="questions" aria-label="セルフチェック質問"></form>
+        <div class="submit-bar">
+          <p><b>すべて回答すると結果が見られます。</b><span>結果画面で相談メモの下書きや要約コピーも使えます。</span></p>
+          <button class="btn primary" id="scoreBtn" type="button" disabled>結果を見る</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="container section results hidden" aria-live="polite">
+      <div class="result-hero panel">
+        <div>
+          <p class="eyebrow">Result</p>
+          <h2 id="resultTitle">診断結果</h2>
+          <p id="resultLead"></p>
+        </div>
+        <div class="score-card"><span>総合スコア</span><strong id="totalScore">--</strong><small>/100</small></div>
+      </div>
+
+      <div class="result-grid">
+        <section class="panel wide">
+          <h3>6領域スコア</h3>
+          <div id="barChart" class="bar-chart"></div>
+        </section>
+        <section class="panel">
+          <h3>今感じやすいこと</h3>
+          <ul id="painList" class="check-list"></ul>
+        </section>
+        <section class="panel calm-panel">
+          <h3>解決の糸口</h3>
+          <ul id="changeList" class="check-list"></ul>
+        </section>
+      </div>
+
+      <section class="panel recommendation">
+        <div>
+          <p class="eyebrow">Next step</p>
+          <h3 id="pathTitle">今の状況に合う進め方</h3>
+          <p id="pathText"></p>
+        </div>
+        <div id="pathSteps" class="path-steps"></div>
+      </section>
+
+      <section class="panel flow-panel">
+        <div>
+          <h3>低いスコアは、次に手をかけやすいテーマです</h3>
+          <p>できていない証拠ではなく、今の授業づくりで無理なく見直しやすいポイントとして受け止めてください。全部ではなく、一つだけ選んで試してみる前提で十分です。</p>
+        </div>
+        <img src="./assets/photos/teacher-next-step.png" alt="ノートを開きながら次の一歩を考える教員の実写写真" />
+      </section>
+
+      <section class="cta-panel">
+        <div>
+          <h3>この結果を相談メモとして残す</h3>
+          <p>セルフチェックの要約が入ったメール下書きを開けます。宛先は空欄なので、自分宛・同僚・支援担当など必要に応じて入れられます。</p>
+        </div>
+        <div class="cta-side">
+          <img src="./assets/photos/one-on-one-support.png" alt="教員が一対一で相談しながら次の進め方を確認している実写写真" />
+          <div class="cta-actions">
+            <a class="btn primary" id="mailtoBtn" href="mailto:">メール下書きを開く</a>
+            <button class="btn light" id="downloadCsv" type="button">結果CSV</button>
+            <button class="btn soft" id="copySummary" type="button">要約コピー</button>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p><b>教員セルフチェック</b> は、授業づくりの悩みや迷いを落ち着いて整理するためのセルフチェックです。</p>
+      <p>人事評価や監視ではなく、自分の状況を見つめ直し、次の一歩を考える用途を想定しています。</p>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
